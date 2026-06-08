@@ -1,0 +1,5 @@
+Metric,White-Box Model,Black-Box + SHAP
+Trust,4.7,4.2
+Accountability,4.6,3.8
+Understandability,4.9,4
+Actionability,4.5,4.4

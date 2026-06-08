@@ -1,0 +1,5 @@
+,Interpretable (Decision Tree),Black-box (Random Forest)
+Accuracy,0.84,0.88
+Fairness,0.92,0.75
+Transparency,0.95,0.3
+Robustness,0.7,0.85

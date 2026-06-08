@@ -1,0 +1,11 @@
+Feature,Importance
+fnlwgt,0.1638287267113894
+age,0.15355030336014208
+capital.gain,0.0933067312890927
+hours.per.week,0.0821173007657502
+marital.status_Married-civ-spouse,0.06869457155655272
+education.num,0.06156007127361354
+relationship_Husband,0.039044365435857105
+capital.loss,0.028874195080960223
+marital.status_Never-married,0.02087873040757159
+occupation_Exec-managerial,0.019093114909020326
